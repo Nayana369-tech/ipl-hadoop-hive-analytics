@@ -1,0 +1,16 @@
+team,runs_scored,batting_run_rate,avg_score,runs_conceded,bowling_economy,avg_conceded,wickets_taken,wickets_lost,run_rate_difference
+Chennai Super Kings,43591,8.47,164.5,42170,8.25,158.5,1644,1421,0.21
+Mumbai Indians,47598,8.49,163.6,46603,8.32,160.1,1776,1736,0.17
+Kolkata Knight Riders,43606,8.39,156.9,43705,8.29,157.8,1627,1645,0.11
+Rising Pune Supergiant,4533,8.09,151.1,4549,7.98,151.6,189,157,0.1
+Gujarat Titans,13743,9.2,178.5,13414,9.12,174.2,508,416,0.09
+Royal Challengers Bengaluru,46291,8.59,161.9,46302,8.55,162.5,1686,1649,0.05
+Sunrisers Hyderabad,34603,8.55,164.8,34570,8.53,163.8,1256,1235,0.02
+Rajasthan Royals,40391,8.45,161.6,40938,8.52,163.1,1442,1500,-0.07
+Kochi Tuskers Kerala,1901,7.55,135.8,1986,7.66,141.9,74,86,-0.11
+Punjab Kings,45526,8.57,164.4,45616,8.7,164.7,1567,1698,-0.13
+Deccan Chargers,11463,7.86,152.8,11618,8.0,154.9,446,483,-0.14
+Delhi Capitals,44210,8.31,157.9,45206,8.48,162.0,1639,1693,-0.17
+Lucknow Super Giants,12753,9.07,177.1,12810,9.35,180.4,414,450,-0.28
+Gujarat Lions,4856,8.49,161.9,5079,8.85,169.3,149,188,-0.37
+Pune Warriors,6358,7.23,141.3,6857,7.75,149.1,238,298,-0.51

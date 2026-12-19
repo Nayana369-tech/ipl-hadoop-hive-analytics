@@ -1,0 +1,5 @@
+pandas
+thrift
+PyHive[hive_pure_sasl]==0.7.0
+streamlit==1.40.2
+plotly
